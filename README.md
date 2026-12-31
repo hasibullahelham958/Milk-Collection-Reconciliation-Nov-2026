@@ -18,3 +18,9 @@ Reconciliation of village collection centre summaries (`Centre_Summaries`) again
 ## Deliverables
 - Google Sheets reconciliation workbook (`Task 2: Milk Collection Reconciliation`)
 - Summary export: `reports/reconciliation_summary_nov2026.csv`
+
+## Verification Summary (Nov 2026)
+- Total Centre Mass: 4,076,933.02 kg
+- Total Plant Mass: 4,060,969.00 kg
+- Net Variance: -15,964.02 kg (-0.39%)
+- Notable outlier: Centre C07 (-2,678.221 kg, -2.61%)
